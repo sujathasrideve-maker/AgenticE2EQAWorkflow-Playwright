@@ -362,4 +362,4 @@ Use the GitHub MCP agent to commit all new files with a descriptive message and 
 ```
 
 ## Improvement ideas: Ask users to select tests when it generates around 60 tests. 
-## Improvement ideas: Get approval in every step after review
+## Improvement ideas: Get approval in every step after review and continue.
