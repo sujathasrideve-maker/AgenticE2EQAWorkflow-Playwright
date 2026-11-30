@@ -1,0 +1,24 @@
+{
+  "name": "agentice2eqaworkflow-playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sujathasrideve-maker/AgenticE2EQAWorkflow-Playwright.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sujathasrideve-maker/AgenticE2EQAWorkflow-Playwright/issues"
+  },
+  "homepage": "https://github.com/sujathasrideve-maker/AgenticE2EQAWorkflow-Playwright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
